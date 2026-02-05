@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Rose Day 🌹 Chat</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <h1>Happy Rose Day 🌹</h1>
+    <p>Spread Love • Make Friends • Chat in Real-time</p>
+    <button id="loginBtn" class="primary-btn">Login with Google</button>
+  </section>
+
+  <!-- App -->
+  <section id="app" class="app hidden">
+
+    <!-- Sidebar -->
+    <aside class="sidebar glass">
+      <div class="profile">
+        <img id="userPhoto" />
+        <h3 id="userName"></h3>
+      </div>
+
+      <h4>Online Friends</h4>
+      <ul id="userList"></ul>
+
+      <button id="logoutBtn" class="logout">Logout</button>
+    </aside>
+
+    <!-- Chat -->
+    <main class="chat glass">
+
+      <div id="messages" class="messages"></div>
+
+      <div class="inputArea">
+        <input id="msgInput" placeholder="Type a sweet message 🌹" />
+        <button id="emojiBtn">😊</button>
+        <button id="sendBtn">Send</button>
+      </div>
+
+    </main>
+
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
