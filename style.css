@@ -1,0 +1,164 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  height:100vh;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+  overflow:hidden;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.primary-btn{
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d6d;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.primary-btn:hover{
+  transform:scale(1.05);
+}
+
+/* APP LAYOUT */
+.app{
+  height:100vh;
+  display:flex;
+}
+
+.hidden{
+  display:none;
+}
+
+/* GLASS EFFECT */
+.glass{
+  backdrop-filter: blur(18px);
+  background: rgba(255,255,255,.15);
+  border-radius:20px;
+  box-shadow:0 8px 32px rgba(0,0,0,.2);
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:280px;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+}
+
+.profile{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.profile img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+  margin-bottom:10px;
+}
+
+#userList{
+  list-style:none;
+  overflow-y:auto;
+  flex:1;
+}
+
+#userList li{
+  padding:6px;
+  font-size:14px;
+}
+
+/* CHAT */
+.chat{
+  flex:1;
+  margin:20px;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+}
+
+.messages{
+  flex:1;
+  overflow-y:auto;
+  margin-bottom:10px;
+}
+
+.msg{
+  padding:8px 14px;
+  margin:6px 0;
+  border-radius:20px;
+  max-width:65%;
+  font-size:14px;
+}
+
+.me{
+  background:#ff4d6d;
+  color:white;
+  margin-left:auto;
+}
+
+.other{
+  background:white;
+  color:#333;
+}
+
+.inputArea{
+  display:flex;
+  gap:8px;
+}
+
+input{
+  flex:1;
+  padding:10px;
+  border-radius:20px;
+  border:none;
+}
+
+button{
+  padding:10px 15px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.logout{
+  background:#222;
+  color:white;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .sidebar{
+    display:none;
+  }
+}
+
+/* animation */
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
